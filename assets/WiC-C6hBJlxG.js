@@ -1,0 +1,1 @@
+import{j as s}from"./index-C-QlQM2q.js";const e=()=>s.jsx("div",{className:"WiC",children:s.jsx("div",{className:"container",children:s.jsx("div",{className:"WiC__content",children:s.jsx("h2",{children:"Website in costruction"})})})}),n=()=>s.jsx(s.Fragment,{children:s.jsx(e,{})});export{n as default};
